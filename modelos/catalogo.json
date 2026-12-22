@@ -1,0 +1,396 @@
+[
+ {
+  "grupo": "Cráneo y columna",
+  "items": [
+   {
+    "slug": "mandibula",
+    "es": "Mandíbula",
+    "la": "Mandibula",
+    "fma": "FMA52748",
+    "dim": [
+     106.3,
+     83.9,
+     84.3
+    ],
+    "tri": 22304
+   },
+   {
+    "slug": "atlas",
+    "es": "Atlas (C1)",
+    "la": "Atlas",
+    "fma": "FMA12519",
+    "dim": [
+     81.2,
+     46.7,
+     18.9
+    ],
+    "tri": 33504
+   },
+   {
+    "slug": "axis",
+    "es": "Axis (C2)",
+    "la": "Axis",
+    "fma": "FMA12520",
+    "dim": [
+     50.4,
+     49.4,
+     45.0
+    ],
+    "tri": 36608
+   },
+   {
+    "slug": "vertebra-c5",
+    "es": "Vértebra cervical C5",
+    "la": "Vertebra cervicalis V",
+    "fma": "FMA12523",
+    "dim": [
+     57.9,
+     54.3,
+     24.0
+    ],
+    "tri": 35136
+   },
+   {
+    "slug": "vertebra-t6",
+    "es": "Vértebra torácica T6",
+    "la": "Vertebra thoracica VI",
+    "fma": "FMA9945",
+    "dim": [
+     71.2,
+     63.5,
+     59.6
+    ],
+    "tri": 35968
+   },
+   {
+    "slug": "vertebra-l3",
+    "es": "Vértebra lumbar L3",
+    "la": "Vertebra lumbalis III",
+    "fma": "FMA13074",
+    "dim": [
+     78.9,
+     85.6,
+     41.9
+    ],
+    "tri": 13088
+   },
+   {
+    "slug": "sacro",
+    "es": "Sacro",
+    "la": "Os sacrum",
+    "fma": "FMA16202",
+    "dim": [
+     117.6,
+     88.5,
+     144.1
+    ],
+    "tri": 39688
+   },
+   {
+    "slug": "craneo",
+    "es": "Cráneo (sin mandíbula)",
+    "la": "Cranium",
+    "fma": "FMA46565",
+    "dim": [
+     151.0,
+     208.8,
+     172.3
+    ],
+    "tri": 121516,
+    "partes": 21
+   }
+  ]
+ },
+ {
+  "grupo": "Tórax y hombro",
+  "items": [
+   {
+    "slug": "costilla-6",
+    "es": "Sexta costilla derecha",
+    "la": "Costa VI dextra",
+    "fma": "FMA8175",
+    "dim": [
+     119.5,
+     189.8,
+     127.7
+    ],
+    "tri": 40984
+   },
+   {
+    "slug": "clavicula",
+    "es": "Clavícula derecha",
+    "la": "Clavicula dextra",
+    "fma": "FMA13322",
+    "dim": [
+     135.3,
+     92.3,
+     46.5
+    ],
+    "tri": 18336
+   },
+   {
+    "slug": "escapula",
+    "es": "Escápula derecha",
+    "la": "Scapula dextra",
+    "fma": "FMA13395",
+    "dim": [
+     109.4,
+     107.9,
+     165.9
+    ],
+    "tri": 26172
+   },
+   {
+    "slug": "esternon",
+    "es": "Esternón",
+    "la": "Sternum",
+    "fma": "FMA7485",
+    "dim": [
+     54.9,
+     83.0,
+     161.2
+    ],
+    "tri": 8114,
+    "partes": 3
+   },
+   {
+    "slug": "caja-toracica",
+    "es": "Caja torácica",
+    "la": "Cavea thoracis",
+    "fma": "FMA7480",
+    "dim": [
+     272.9,
+     210.2,
+     362.4
+    ],
+    "tri": 194110,
+    "partes": 41
+   }
+  ]
+ },
+ {
+  "grupo": "Miembro superior",
+  "items": [
+   {
+    "slug": "humero",
+    "es": "Húmero derecho",
+    "la": "Humerus dexter",
+    "fma": "FMA23130",
+    "dim": [
+     100.6,
+     48.8,
+     307.2
+    ],
+    "tri": 15136
+   },
+   {
+    "slug": "radio",
+    "es": "Radio derecho",
+    "la": "Radius dexter",
+    "fma": "FMA23464",
+    "dim": [
+     59.4,
+     65.3,
+     228.8
+    ],
+    "tri": 43008
+   },
+   {
+    "slug": "cubito",
+    "es": "Cúbito derecho",
+    "la": "Ulna dextra",
+    "fma": "FMA23467",
+    "dim": [
+     49.6,
+     78.0,
+     246.8
+    ],
+    "tri": 13344
+   },
+   {
+    "slug": "mano",
+    "es": "Mano derecha (huesos)",
+    "la": "Manus dextra",
+    "fma": "FMA9713",
+    "dim": [
+     104.8,
+     82.8,
+     143.6
+    ],
+    "tri": 60088,
+    "partes": 19
+   }
+  ]
+ },
+ {
+  "grupo": "Pelvis y miembro inferior",
+  "items": [
+   {
+    "slug": "coxal",
+    "es": "Hueso coxal derecho",
+    "la": "Os coxae dextrum",
+    "fma": "FMA16586",
+    "dim": [
+     141.6,
+     137.4,
+     205.3
+    ],
+    "tri": 37984
+   },
+   {
+    "slug": "femur",
+    "es": "Fémur derecho",
+    "la": "Femur dextrum",
+    "fma": "FMA24474",
+    "dim": [
+     117.8,
+     62.4,
+     465.8
+    ],
+    "tri": 12408
+   },
+   {
+    "slug": "rotula",
+    "es": "Rótula derecha",
+    "la": "Patella dextra",
+    "fma": "FMA24486",
+    "dim": [
+     41.1,
+     21.0,
+     38.9
+    ],
+    "tri": 19584
+   },
+   {
+    "slug": "tibia",
+    "es": "Tibia derecha",
+    "la": "Tibia dextra",
+    "fma": "FMA24477",
+    "dim": [
+     73.6,
+     62.2,
+     379.7
+    ],
+    "tri": 26624
+   },
+   {
+    "slug": "perone",
+    "es": "Peroné derecho",
+    "la": "Fibula dextra",
+    "fma": "FMA24480",
+    "dim": [
+     35.5,
+     29.4,
+     384.2
+    ],
+    "tri": 18272
+   },
+   {
+    "slug": "pelvis",
+    "es": "Pelvis ósea",
+    "la": "Pelvis ossea",
+    "fma": "FMA16580",
+    "dim": [
+     289.6,
+     146.3,
+     206.1
+    ],
+    "tri": 14628,
+    "partes": 3
+   },
+   {
+    "slug": "pie",
+    "es": "Pie derecho (huesos)",
+    "la": "Pes dexter",
+    "fma": "FMA11343",
+    "dim": [
+     123.9,
+     211.4,
+     73.3
+    ],
+    "tri": 83160,
+    "partes": 26
+   }
+  ]
+ },
+ {
+  "grupo": "Órganos",
+  "items": [
+   {
+    "slug": "rinon",
+    "es": "Riñón derecho",
+    "la": "Ren dexter",
+    "fma": "FMA7204",
+    "dim": [
+     57.0,
+     46.8,
+     104.3
+    ],
+    "tri": 36960
+   },
+   {
+    "slug": "estomago",
+    "es": "Estómago",
+    "la": "Gaster",
+    "fma": "FMA7148",
+    "dim": [
+     134.3,
+     112.5,
+     116.5
+    ],
+    "tri": 28960
+   },
+   {
+    "slug": "cerebelo",
+    "es": "Cerebelo",
+    "la": "Cerebellum",
+    "fma": "FMA67944",
+    "dim": [
+     106.5,
+     56.3,
+     53.3
+    ],
+    "tri": 47700
+   },
+   {
+    "slug": "corazon",
+    "es": "Corazón",
+    "la": "Cor",
+    "fma": "FMA7088",
+    "dim": [
+     115.7,
+     106.3,
+     104.6
+    ],
+    "tri": 102802,
+    "partes": 83
+   },
+   {
+    "slug": "encefalo",
+    "es": "Encéfalo",
+    "la": "Encephalon",
+    "fma": "FMA50801",
+    "dim": [
+     138.8,
+     180.0,
+     166.0
+    ],
+    "tri": 322262,
+    "partes": 59
+   },
+   {
+    "slug": "higado",
+    "es": "Hígado",
+    "la": "Hepar",
+    "fma": "FMA7197",
+    "dim": [
+     209.4,
+     159.1,
+     155.2
+    ],
+    "tri": 191610,
+    "partes": 60
+   }
+  ]
+ }
+]
